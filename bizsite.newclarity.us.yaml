@@ -1,0 +1,68 @@
+# valjean site file. Edit it, then run `valjean check` and `valjean convert`
+# with this file's name. Every key is documented in the valjean README.
+
+key: bizsite-newclarity-us
+# Every host the site was served from; the first is where missing media is
+# downloaded from. Links to any of them become site-relative.
+domains:
+  - bizsite.newclarity.us
+sources:
+  # wxr: path/to/export.xml
+  dump: wordpress/bizsite.sql
+  table_prefix: wp_
+  # A copy of the old web root; media is copied from here, else downloaded.
+  docroot: static  # the old site's wp-content/uploads is here
+# post_types: [post, page]
+
+# Each WordPress taxonomy, the Hugo taxonomy it becomes, and its terms.
+# Map an old slug to a new slug, to several ([a, b]), to another taxonomy
+# (tags:b), or to [] to drop it. Unlisted terms keep their slug, so delete
+# the lines you don't change. names: gives display names to new slugs.
+taxonomies:
+  category:
+    hugo: categories
+    terms:
+      campus-updates: campus-updates  # 1, Campus Updates
+      history-culture: history-culture  # 1, History & Culture
+      inspiration-positivity: inspiration-positivity  # 1, Inspiration & Positivity
+      school-events: school-events  # 2, School Events
+      school-updates-insights: school-updates-insights  # 1, School Updates & Insights
+      sports-and-athletics: sports-and-athletics  # 1, Sports and Athletics
+      student-projects: student-projects  # 1, Student Projects
+
+# author: is written for sites with more than one author, from the display name.
+# authors: sets the name by nicename (the slug in /author/x/), and turns author: on.
+# authors:
+#   jane-doe: Jane Doe
+
+# Postmeta copied into front matter: meta key: front matter field (empty keeps the key).
+# convert lists the keys your posts have in .valjean/meta-keys.tsv.
+# meta:
+#   _yoast_wpseo_metadesc: description
+#   subtitle: ""
+
+# Terms added to every item from this site, by Hugo taxonomy.
+# add_terms:
+#   categories: [archive]
+
+slugs:
+  redash: false
+
+# Exceptions for single posts or pages, by their WordPress path.
+items:
+  - path: /home/             # WordPress's front page; layouts/home.html builds it here
+    action: redirect
+    to: /
+  - path: /news/             # WordPress's posts page; layouts/news.html lists the posts
+    front_matter:
+      layout: news
+
+# Redirects from outside WordPress.
+redirects:
+  exact:
+    /about/: /about-2/       # the old menu linked to /about/
+    /author/demo-author/: /news/
+    /category/junior-prep/: /news/    # categories without posts
+    /category/junior-prep/feed/: /index.xml
+    /category/uncategorized/: /news/
+    /category/uncategorized/feed/: /index.xml

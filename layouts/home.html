@@ -1,0 +1,16 @@
+{{/* The old front page was a WordPress block template, not a page, so it was rebuilt here by hand. */}}
+{{ define "hero" }}<div class="hero"><h1>Education with Heart &amp; Soul</h1></div>{{ end }}
+{{ define "main" }}
+<p class="lead">Kentwood, an independent day and boarding school for boys and girls aged 4 to 18.</p>
+<div class="tiles">
+<section class="photo" style="background-image:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.85) 70%),url({{ "images/school-building.jpg" | relURL }})"><h2>Welcome from the Headteacher</h2><p>At Kentwood Academy, our guiding principle is ‘Aim High, Be Kind, and Dare to be Different’. This motto, deeply rooted at our core, combined with exceptional teaching sets us apart.</p><a class="button" href="{{ "/welcome-from-the-headteacher/" | relURL }}">Read More</a></section>
+<section><h2>Arrange a Personal Visit</h2><p>Experience Kentwood Academy firsthand. Tailored to your child’s interests and admission stage, we offer visits year-round, from Nursery to Prep School.</p><a class="button" href="{{ "/visit/" | relURL }}">Arrange a Visit</a></section>
+<section><h2>Admissions</h2><p>Selecting the ideal educational environment for your child is a significant and profound choice.</p><a class="button" href="{{ "/admissions/" | relURL }}">Read More</a></section>
+<section><h2>The Ethos and the Environment</h2><p>At Kentwood Academy, our ethos goes beyond academia. We believe in nurturing the whole child, promoting resilience, creativity, and global awareness.</p><a class="button" href="{{ "/the-ethos-and-the-environment/" | relURL }}">Read More</a></section>
+<section class="photo" style="background-image:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.85) 70%),url({{ "wp-content/uploads/2023/10/library-statue.jpg" | relURL }})"><h2>Academic Excellence</h2><p>85% A*-B Grades at A Level. Dynamic instruction fosters intellectual curiosity, autonomy, and self-assurance.</p><a class="button" href="{{ "/academic/" | relURL }}">Read More</a></section>
+<section><h2>A Happy Learning Environment</h2><p>Our mission is to ignite a lifelong passion for learning. By challenging the advanced and uplifting the less assured, we ensure each pupil realizes their unique academic potential.</p><a class="button" href="{{ "/school-life/" | relURL }}">Read More</a></section>
+</div>
+<div class="wide"><h2>Recent Highlights</h2>
+{{ partial "posts.html" (first 3 (where site.RegularPages "Section" "posts")) }}
+<p><a href="{{ "/news/" | relURL }}">See More →</a></p></div>
+{{ end }}

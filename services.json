@@ -1,0 +1,9 @@
+{
+  "domain": "bizsite.newclarity.us",
+  "settings_dir": "newclarity-us",
+  "bulk_redirects": {
+    "list": "bizsite_newclarity_us_old_urls",
+    "file": ".valjean/redirect-list.tsv",
+    "live_checks": ["^/category/", "^/author/"]
+  }
+}

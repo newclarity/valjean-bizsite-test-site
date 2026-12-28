@@ -1,0 +1,3 @@
+<div class="cards">{{ range . }}<article>
+{{ $p := . }}{{ with .Params.images }}<a href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ index . 0 | relURL }}" alt="" loading="lazy"></a>{{ end }}
+<p class="meta">{{ .Date.Format "2 January 2006" }}</p><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Summary | plainify | truncate 160 }}</p></article>{{ end }}</div>

@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ $post := eq .Section "posts" }}
+<article class="full">
+{{ if $post }}<p class="meta center">{{ .Date.Format "2 January 2006" }}</p>{{ end }}
+<h1>{{ .Title }}</h1>
+{{ with .Params.images }}<img class="featured" src="{{ index . 0 | relURL }}" alt="">{{ end }}
+<div class="text">{{ .Content }}
+{{ if $post }}{{ with .GetTerms "categories" }}<p class="meta">{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>{{ end }}{{ end }}
+{{ partial "valjean/comments.html" . }}</div>
+</article>
+{{ end }}

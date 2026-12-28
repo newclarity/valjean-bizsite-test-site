@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en-gb" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+{{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}">{{ end }}
+<link rel="icon" href="{{ "wp-content/uploads/2023/10/school-logo.png" | relURL }}">
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body{{ if .IsHome }} class="home"{{ end }}>
+<p class="note">A demonstration site, converted from WordPress to Hugo by <a href="https://valjean.app/">Valjean</a>. The school is made up.</p>
+<header>
+<nav class="top" aria-label="Portals">{{ partial "menu.html" site.Menus.top }}</nav>
+<div class="bar">
+<nav aria-label="About and admissions">{{ partial "menu.html" site.Menus.left }}</nav>
+<a class="brand" href="{{ "/" | relURL }}"><img src="{{ "wp-content/uploads/2023/10/school-logo.png" | relURL }}" alt="" width="64" height="64">{{ site.Title }}</a>
+<nav class="right" aria-label="School life">{{ partial "menu.html" site.Menus.right }}</nav>
+</div>
+{{ block "hero" . }}{{ end }}
+</header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer>
+<div class="call"><p>We look forward to welcoming you to Kentwood.</p><p>{{ range slice "visit" "enquire" "apply" }}<a class="button" href="{{ printf "/%s/" . | relURL }}">{{ title . }}</a> {{ end }}</p></div>
+<div class="foot"><p>Greenwood Lane, Hawthorn Hill, Kent, CT12 4YZ<br>01234567890</p><nav aria-label="Footer">{{ partial "menu.html" site.Menus.footer }}</nav></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="wide">{{ .Content }}
+{{ if eq .Kind "taxonomy" }}<ul>{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ len .Pages }})</li>{{ end }}</ul>
+{{ else }}{{ partial "posts.html" .RegularPages }}{{ end }}</div>
+{{ end }}
