@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
 {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+<meta name="robots" content="noindex">
 <link rel="canonical" href="{{ .Permalink }}">
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}">{{ end }}
 <link rel="icon" href="{{ "wp-content/uploads/2023/10/school-logo.png" | relURL }}">
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>
 <body{{ if .IsHome }} class="home"{{ end }}>
-<p class="note">A demonstration site, converted from WordPress to Hugo by <a href="https://valjean.app/">Valjean</a>. The school is made up.</p>
+<p class="example">Example site, not a real school. Converted from WordPress to Hugo by <a href="https://valjean.app/">Valjean</a>.</p>
 <header>
 <nav class="top" aria-label="Portals">{{ partial "menu.html" (index site.Menus "header-navigation") }}</nav>
 <div class="bar">
