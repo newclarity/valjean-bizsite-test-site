@@ -1,4 +1,0 @@
-{{ define "main" }}
-<h1>{{ .Title }}</h1>
-<div class="wide">{{ .Content }}{{ partial "posts.html" (where site.RegularPages "Section" "posts") }}</div>
-{{ end }}

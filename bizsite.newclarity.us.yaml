@@ -48,21 +48,9 @@ taxonomies:
 slugs:
   redash: false
 
-# Exceptions for single posts or pages, by their WordPress path.
-items:
-  - path: /home/             # WordPress's front page; layouts/home.html builds it here
-    action: redirect
-    to: /
-  - path: /news/             # WordPress's posts page; layouts/news.html lists the posts
-    front_matter:
-      layout: news
-
 # Redirects from outside WordPress.
 redirects:
   exact:
-    /about/: /about-2/       # the old menu linked to /about/
+    /about/: /about-2/       # an old link on the site
     /author/demo-author/: /news/
-    /category/junior-prep/: /news/    # categories without posts
-    /category/junior-prep/feed/: /index.xml
-    /category/uncategorized/: /news/
-    /category/uncategorized/feed/: /index.xml
+    /home/feed/: /           # the front page's feed

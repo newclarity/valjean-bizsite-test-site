@@ -47,8 +47,8 @@ source	target
 /category/inspiration-positivity/	/categories/inspiration-positivity/
 /category/inspiration-positivity/feed	/categories/inspiration-positivity/index.xml
 /category/inspiration-positivity/feed/	/categories/inspiration-positivity/index.xml
-/category/junior-prep	/news/
-/category/junior-prep/	/news/
+/category/junior-prep	/categories/
+/category/junior-prep/	/categories/
 /category/junior-prep/feed	/index.xml
 /category/junior-prep/feed/	/index.xml
 /category/school-events	/categories/school-events/
@@ -67,8 +67,8 @@ source	target
 /category/student-projects/	/categories/student-projects/
 /category/student-projects/feed	/categories/student-projects/index.xml
 /category/student-projects/feed/	/categories/student-projects/index.xml
-/category/uncategorized	/news/
-/category/uncategorized/	/news/
+/category/uncategorized	/categories/
+/category/uncategorized/	/categories/
 /category/uncategorized/feed	/index.xml
 /category/uncategorized/feed/	/index.xml
 /comments/feed	/index.xml

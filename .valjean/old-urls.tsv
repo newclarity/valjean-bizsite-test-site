@@ -26,7 +26,7 @@ site	kind	old_path
 	redirect	/feed/rdf/
 	redirect	/feed/rss/
 	redirect	/feed/rss2/
-	redirect	/home/
+	redirect	/home/feed/
 bizsite-newclarity-us	home	/
 bizsite-newclarity-us	date	/2023/
 bizsite-newclarity-us	date	/2023/09/

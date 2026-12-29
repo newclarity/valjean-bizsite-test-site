@@ -6,7 +6,6 @@ wp_site: bizsite-newclarity-us
 wp_id: 12
 wp_guid: https://bizsite.newclarity.us/?page_id=12
 wp_type: page
-layout: news
 ---
 
 

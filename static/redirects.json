@@ -9,7 +9,7 @@
   "/category/history-culture/feed/": "/categories/history-culture/index.xml",
   "/category/inspiration-positivity/": "/categories/inspiration-positivity/",
   "/category/inspiration-positivity/feed/": "/categories/inspiration-positivity/index.xml",
-  "/category/junior-prep/": "/news/",
+  "/category/junior-prep/": "/categories/",
   "/category/junior-prep/feed/": "/index.xml",
   "/category/school-events/": "/categories/school-events/",
   "/category/school-events/feed/": "/categories/school-events/index.xml",
@@ -19,7 +19,7 @@
   "/category/sports-and-athletics/feed/": "/categories/sports-and-athletics/index.xml",
   "/category/student-projects/": "/categories/student-projects/",
   "/category/student-projects/feed/": "/categories/student-projects/index.xml",
-  "/category/uncategorized/": "/news/",
+  "/category/uncategorized/": "/categories/",
   "/category/uncategorized/feed/": "/index.xml",
   "/comments/feed/": "/index.xml",
   "/feed/": "/index.xml",
@@ -27,7 +27,7 @@
   "/feed/rdf/": "/index.xml",
   "/feed/rss/": "/index.xml",
   "/feed/rss2/": "/index.xml",
-  "/home/": "/"
+  "/home/feed/": "/"
  },
  "rules": null,
  "ids": {

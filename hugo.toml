@@ -8,149 +8,148 @@ locale = "en-gb"
 [markup.goldmark.renderer]
   unsafe = true
 
-# The old site's menus. WordPress's block themes keep menus as blocks, which Valjean doesn't convert.
-[menus]
-  [[menus.top]]
-    name = "Term Dates"
-    pageRef = "/pages/term-dates"
-    weight = 1
-  [[menus.top]]
-    name = "Parent Portal"
-    pageRef = "/pages/parent-portal"
-    weight = 2
-  [[menus.top]]
-    name = "Pupil Portal"
-    pageRef = "/pages/pupil-portal"
-    weight = 3
-  [[menus.top]]
-    name = "Staff Portal"
-    pageRef = "/pages/stuff-portal"
-    weight = 4
-  [[menus.top]]
-    name = "Contact"
-    pageRef = "/pages/contact"
-    weight = 5
-  [[menus.left]]
-    name = "About"
-    pageRef = "/pages/about-2"
-    weight = 1
-    identifier = "about-2"
-  [[menus.left]]
-    name = "Welcome from the Headteacher"
-    pageRef = "/pages/welcome-from-the-headteacher"
-    parent = "about-2"
-    weight = 2
-  [[menus.left]]
-    name = "The Ethos and the Environment"
-    pageRef = "/pages/the-ethos-and-the-environment"
-    parent = "about-2"
-    weight = 3
-  [[menus.left]]
-    name = "Academic"
-    pageRef = "/pages/academic"
-    weight = 4
-  [[menus.left]]
-    name = "Admissions"
-    pageRef = "/pages/admissions"
-    weight = 5
-  [[menus.left]]
-    name = "Fees"
-    pageRef = "/pages/fees"
-    weight = 6
-  [[menus.left]]
-    name = "Enquire"
-    pageRef = "/pages/enquire"
-    weight = 7
-  [[menus.left]]
-    name = "Visit"
-    pageRef = "/pages/visit"
-    weight = 8
-  [[menus.left]]
-    name = "Apply"
-    pageRef = "/pages/apply"
-    weight = 9
-  [[menus.right]]
-    name = "School Life"
-    pageRef = "/pages/school-life"
-    weight = 1
-  [[menus.right]]
-    name = "Junior Prep"
-    pageRef = "/pages/junior-prep"
-    weight = 2
-  [[menus.right]]
-    name = "Senior Prep"
-    pageRef = "/pages/senior-prep"
-    weight = 3
-  [[menus.right]]
-    name = "Senior"
-    pageRef = "/pages/senior"
-    weight = 4
-  [[menus.right]]
-    name = "Boarding"
-    pageRef = "/pages/boarding"
-    weight = 5
-    identifier = "boarding"
-  [[menus.right]]
-    name = "Boarding For All Ages"
-    pageRef = "/pages/boarding-boarding-for-all-ages"
-    parent = "boarding"
-    weight = 6
-  [[menus.right]]
-    name = "Weekly & Flexi Boarding"
-    pageRef = "/pages/boarding-weekly-flexi-boarding"
-    parent = "boarding"
-    weight = 7
-  [[menus.right]]
-    name = "Full Boarding"
-    pageRef = "/pages/boarding-full-boarding"
-    parent = "boarding"
-    weight = 8
-  [[menus.right]]
-    name = "Boarding Houses"
-    pageRef = "/pages/boarding-boarding-houses"
-    parent = "boarding"
-    weight = 9
-  [[menus.right]]
-    name = "News"
-    pageRef = "/pages/news"
-    weight = 10
-  [[menus.footer]]
-    name = "Cookie Policy"
-    pageRef = "/pages/cookie-policy"
-    weight = 1
-  [[menus.footer]]
-    name = "Privacy Policy"
-    pageRef = "/pages/privacy-policy"
-    weight = 2
-  [[menus.footer]]
-    name = "Policies"
-    pageRef = "/pages/policies"
-    weight = 3
-  [[menus.footer]]
-    name = "Parent Portal"
-    pageRef = "/pages/parent-portal"
-    weight = 4
-  [[menus.footer]]
-    name = "Pupil Portal"
-    pageRef = "/pages/pupil-portal"
-    weight = 5
-  [[menus.footer]]
-    name = "Staff Portal"
-    pageRef = "/pages/stuff-portal"
-    weight = 6
-  [[menus.footer]]
-    name = "Term Dates"
-    pageRef = "/pages/term-dates"
-    weight = 7
-  [[menus.footer]]
-    name = "School Calendar"
-    pageRef = "/pages/school-calendar"
-    weight = 8
-  [[menus.footer]]
-    name = "Admissions"
-    pageRef = "/pages/admissions"
-    weight = 9
-
 # Added by valjean: WordPress permalinks for converted posts.
 [permalinks]
   posts = "/:contentbasename/"
+
+# Added by valjean: WordPress menus.
+[[menus.header-navigation]]
+  name = "Term Dates"
+  pageRef = "/pages/term-dates"
+  weight = 1
+[[menus.header-navigation]]
+  name = "Parent Portal"
+  pageRef = "/pages/parent-portal"
+  weight = 2
+[[menus.header-navigation]]
+  name = "Pupil Portal"
+  pageRef = "/pages/pupil-portal"
+  weight = 3
+[[menus.header-navigation]]
+  name = "Stuff Portal"
+  pageRef = "/pages/stuff-portal"
+  weight = 4
+[[menus.header-navigation]]
+  name = "Contact"
+  pageRef = "/pages/contact"
+  weight = 5
+[[menus.header-navigation-2]]
+  name = "About"
+  pageRef = "/pages/about-2"
+  identifier = "about"
+  weight = 1
+[[menus.header-navigation-2]]
+  name = "Welcome from the Headteacher"
+  pageRef = "/pages/welcome-from-the-headteacher"
+  parent = "about"
+  weight = 2
+[[menus.header-navigation-2]]
+  name = "The Ethos and the Environment"
+  pageRef = "/pages/the-ethos-and-the-environment"
+  parent = "about"
+  weight = 3
+[[menus.header-navigation-2]]
+  name = "Academic"
+  pageRef = "/pages/academic"
+  weight = 4
+[[menus.header-navigation-2]]
+  name = "Admissions"
+  pageRef = "/pages/admissions"
+  weight = 5
+[[menus.header-navigation-2]]
+  name = "Fees"
+  pageRef = "/pages/fees"
+  weight = 6
+[[menus.header-navigation-2]]
+  name = "Enquire"
+  pageRef = "/pages/enquire"
+  weight = 7
+[[menus.header-navigation-2]]
+  name = "Visit"
+  pageRef = "/pages/visit"
+  weight = 8
+[[menus.header-navigation-2]]
+  name = "Apply"
+  pageRef = "/pages/apply"
+  weight = 9
+[[menus.header-navigation-3]]
+  name = "School Life"
+  pageRef = "/pages/school-life"
+  weight = 1
+[[menus.header-navigation-3]]
+  name = "Junior Prep"
+  pageRef = "/pages/junior-prep"
+  weight = 2
+[[menus.header-navigation-3]]
+  name = "Senior Prep"
+  pageRef = "/pages/senior-prep"
+  weight = 3
+[[menus.header-navigation-3]]
+  name = "Senior"
+  pageRef = "/pages/senior"
+  weight = 4
+[[menus.header-navigation-3]]
+  name = "Boarding"
+  pageRef = "/pages/boarding"
+  identifier = "boarding"
+  weight = 5
+[[menus.header-navigation-3]]
+  name = "Boarding For All Ages"
+  pageRef = "/pages/boarding-boarding-for-all-ages"
+  parent = "boarding"
+  weight = 6
+[[menus.header-navigation-3]]
+  name = "Weekly & Flexi Boarding"
+  pageRef = "/pages/boarding-weekly-flexi-boarding"
+  parent = "boarding"
+  weight = 7
+[[menus.header-navigation-3]]
+  name = "Full Boarding"
+  pageRef = "/pages/boarding-full-boarding"
+  parent = "boarding"
+  weight = 8
+[[menus.header-navigation-3]]
+  name = "Boarding Houses"
+  pageRef = "/pages/boarding-boarding-houses"
+  parent = "boarding"
+  weight = 9
+[[menus.header-navigation-3]]
+  name = "News"
+  pageRef = "/posts"
+  weight = 10
+[[menus.menu]]
+  name = "Cookie Policy"
+  pageRef = "/pages/cookie-policy"
+  weight = 1
+[[menus.menu]]
+  name = "Privacy Policy"
+  pageRef = "/pages/privacy-policy"
+  weight = 2
+[[menus.menu]]
+  name = "Policies"
+  pageRef = "/pages/policies"
+  weight = 3
+[[menus.menu-2]]
+  name = "Parent Portal"
+  pageRef = "/pages/parent-portal"
+  weight = 1
+[[menus.menu-2]]
+  name = "Pupil Portal"
+  pageRef = "/pages/pupil-portal"
+  weight = 2
+[[menus.menu-2]]
+  name = "Stuff Portal"
+  pageRef = "/pages/stuff-portal"
+  weight = 3
+[[menus.menu-3]]
+  name = "Term Dates"
+  pageRef = "/pages/term-dates"
+  weight = 1
+[[menus.menu-3]]
+  name = "School Calendar"
+  pageRef = "/pages/school-calendar"
+  weight = 2
+[[menus.menu-3]]
+  name = "Admissions"
+  pageRef = "/pages/admissions"
+  weight = 3
